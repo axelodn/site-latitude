@@ -31,6 +31,17 @@ export const metadata: Metadata = {
   },
 };
 
+// Sportif soutenu par Latitude Organisation (section « Soutien aux jeunes sportifs »)
+const sportif = {
+  name: "Nans Madelenat",
+  sport: "Biathlon",
+  description:
+    "biathlète français de 19 ans, membre du groupe junior « Excellence 2030 » de la Fédération Française de Ski. Vainqueur du classement général de la Coupe de France U19, il a terminé deux fois 4ᵉ aux Championnats du Monde Jeune.",
+  image: "/images/nans-madelenat-biathlon.webp",
+  alt: "Nans Madelenat, biathlète soutenu par Latitude Organisation",
+  leetchiUrl: "https://www.soutienstonsportif.fr/project/nans-madelenat-biathlon",
+};
+
 export default function QuiSommesNous() {
   const breadcrumbs = [
     { label: "Accueil", href: "/" },
@@ -295,6 +306,66 @@ export default function QuiSommesNous() {
                     d&apos;un même idéal&nbsp;: laisser derrière soi ce qui nous semble être le plus beau.
                   </p>
                 </div>
+              </div>
+            </div>
+          </div>
+
+          {/* Soutien aux jeunes sportifs */}
+          <div
+            className="mt-10 border border-white/10 p-10 lg:p-14 relative overflow-hidden"
+            style={{ background: "rgba(201,169,97,0.04)" }}
+          >
+            <div className="grid lg:grid-cols-2 gap-10 items-center relative z-10">
+              <div className="relative overflow-hidden order-2 lg:order-1" style={{ height: "380px" }}>
+                <Image
+                  src={sportif.image}
+                  alt={sportif.alt}
+                  fill
+                  className="object-cover object-center"
+                  sizes="(max-width: 1024px) 100vw, 50vw"
+                  style={{ filter: "brightness(0.85)" }}
+                />
+                <div
+                  className="absolute inset-0"
+                  style={{ background: "linear-gradient(to top, rgba(0,0,0,0.6) 0%, transparent 60%)" }}
+                />
+                <span
+                  className="absolute bottom-4 left-4 font-inter text-xs font-medium tracking-[0.25em] uppercase text-white/80"
+                  style={{ textShadow: "0 1px 4px rgba(0,0,0,0.8)" }}
+                >
+                  {sportif.name} · {sportif.sport}
+                </span>
+              </div>
+              <div className="order-1 lg:order-2">
+                <span
+                  className="inline-block font-inter text-xs font-medium tracking-[0.3em] uppercase px-4 py-2 border mb-6"
+                  style={{ borderColor: "#C9A961", color: "#C9A961" }}
+                >
+                  Soutien aux jeunes sportifs
+                </span>
+                <h3 className="font-playfair text-3xl md:text-4xl text-white font-normal leading-tight mb-6">
+                  Accompagner la <span className="font-bold">nouvelle génération</span>
+                </h3>
+                <p className="font-inter text-white/70 text-lg leading-relaxed mb-6">
+                  Latitude Organisation soutient financièrement de jeunes sportifs dans leur
+                  parcours vers le haut niveau. Aujourd&apos;hui, nous accompagnons{" "}
+                  <strong className="text-white/90">{sportif.name}</strong>, {sportif.description}
+                </p>
+                <div className="border-l-2 pl-6 mb-8" style={{ borderColor: "#C9A961" }}>
+                  <p className="font-inter text-white/60 text-sm leading-relaxed">
+                    Le goût de l&apos;effort, la persévérance et l&apos;esprit d&apos;équipe sont aussi
+                    les valeurs que nous mettons au service de vos événements.
+                  </p>
+                </div>
+                <a
+                  href={sportif.leetchiUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-block font-inter text-sm font-medium tracking-[0.15em] uppercase px-8 py-4 border transition-colors hover:bg-[#C9A961] hover:text-black"
+                  style={{ borderColor: "#C9A961", color: "#C9A961" }}
+                >
+                  Soutenir sa cagnotte
+                </a>
               </div>
             </div>
           </div>
